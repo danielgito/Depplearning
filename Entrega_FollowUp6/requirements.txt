@@ -1,0 +1,9 @@
+huggingface-hub
+matplotlib
+numpy
+Pillow
+sacrebleu
+scikit-learn
+torch>=2.6
+torchvision
+transformers>=5,<6

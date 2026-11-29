@@ -1,0 +1,9 @@
+{
+  "candidates": 13,
+  "item_type": "pregunta",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "provider": "hf-inference",
+  "query": "I lost my card, how can I get a replacement Medicare card",
+  "state": "bloqueado",
+  "reason": "HF_TOKEN ausente"
+}

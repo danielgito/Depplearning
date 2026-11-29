@@ -1,0 +1,27 @@
+{
+  "input_commit": "2ac4381dc469b72bd875845caf9bb2e46b250f7e",
+  "python": "3.12.14",
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "transformers": "5.24.1",
+    "huggingface-hub": "2.5.0",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "sacrebleu": "2.6.0"
+  },
+  "device": "cpu",
+  "source_sha256": {
+    "Embedding_as_a_Service.ipynb": "16411ccef849c771d4a59a87fad52856f7644f388bb619f07585e5f933d068ef",
+    "FineTunning an LLM.ipynb": "0308ca3ddb3475061cfba0449506d0737787801d3c0cd58c59ee1c916b07e1ee",
+    "Image_Classification_CLIP.ipynb": "e878e34b7f137fa50a35f36ac63a842f520fc5d6d8701409edc56b5df8ff89e0",
+    "Text_Transformer_Encoder.ipynb": "4b72372c6d6697b692db67fe04dc053cfbfc4aad9b143dec2841f961a8ca2bdc",
+    "eng.csv": "847ff640297c9077ed95c105b1f73ccafd7a5eba4e4e49f44a488ef81e2ba825",
+    "eng1.csv": "c165a9b27baa1a7dd70f5949cbeafb792e77b99acdae2fd0fbcf1a89688b9df8",
+    "panorama.jpg": "0c1139200079108ac9669f7e1c732d40d7656d6d3c9f7bd76390f8c6a43d4aa2"
+  },
+  "model_sha256": {
+    "t5/model.safetensors": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc",
+    "owl/pytorch_model.bin": "02437334ba11db56a312a6c3f0f351f610a1075751bfe36b689636a826d5b531"
+  }
+}
