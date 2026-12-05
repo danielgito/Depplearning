@@ -1,0 +1,10 @@
+clase_real,imagenes,errores_normal,errores_cbam,cambio_cbam_menos_normal,errores_self,cambio_self_menos_normal,errores_atencion,cambio_atencion_menos_normal
+basophil,182,114,106,-8,30,-84,64,-50
+eosinophil,467,5,11,6,6,1,4,-1
+erythroblast,232,19,65,46,14,-5,9,-10
+ig,434,95,91,-4,69,-26,70,-25
+lymphocyte,182,14,39,25,21,7,18,4
+monocyte,213,45,125,80,72,27,38,-7
+neutrophil,500,30,6,-24,14,-16,21,-9
+platelet,352,0,1,1,0,0,0,0
+TOTAL,2562,322,444,122,226,-96,224,-98

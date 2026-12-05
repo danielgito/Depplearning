@@ -1,0 +1,16 @@
+{
+  "modelo": "cbam",
+  "semilla": 0,
+  "parametros": 24842,
+  "mejor_epoca": 3,
+  "f1_val": 0.7752830132357266,
+  "motivo_parada": "max_epocas",
+  "epocas_ejecutadas": 3,
+  "seg_por_epoca": 13.566722386333339,
+  "seg_total": 40.70016715900002,
+  "seg_solo_train": 36.54544105700003,
+  "seg_solo_val": 4.154726101999984,
+  "seg_real_modelo": 40.715730404,
+  "vram_pico_asignada_MiB": null,
+  "vram_pico_reservada_MiB": null
+}

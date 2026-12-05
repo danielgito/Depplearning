@@ -1,0 +1,9 @@
+real\prediccion,basophil,eosinophil,erythroblast,ig,lymphocyte,monocyte,neutrophil,platelet
+basophil,68,21,0,47,30,15,1,0
+eosinophil,0,462,0,0,1,0,4,0
+erythroblast,0,0,213,3,2,0,2,12
+ig,12,7,9,339,12,44,11,0
+lymphocyte,0,0,2,5,168,3,4,0
+monocyte,0,0,1,41,3,168,0,0
+neutrophil,0,3,4,15,1,2,470,5
+platelet,0,0,0,0,0,0,0,352

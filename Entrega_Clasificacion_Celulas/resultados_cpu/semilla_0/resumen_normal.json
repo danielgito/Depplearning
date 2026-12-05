@@ -1,0 +1,16 @@
+{
+  "modelo": "normal",
+  "semilla": 0,
+  "parametros": 24232,
+  "mejor_epoca": 3,
+  "f1_val": 0.8088715417184251,
+  "motivo_parada": "max_epocas",
+  "epocas_ejecutadas": 3,
+  "seg_por_epoca": 9.63675278333333,
+  "seg_total": 28.910258349999992,
+  "seg_solo_train": 26.676170383999988,
+  "seg_solo_val": 2.234087966000004,
+  "seg_real_modelo": 28.921965616999984,
+  "vram_pico_asignada_MiB": null,
+  "vram_pico_reservada_MiB": null
+}

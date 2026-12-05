@@ -1,0 +1,65 @@
+imagen,path,grupo,real,modelo,prediccion,prob_predicha,prob_real,perdida
+0,bloodcells_dataset/basophil/BA_232284.jpg,Ejemplo por clase,basophil,normal,monocyte,0.4506509006023407,0.15477433800697327,1.865787148475647
+0,bloodcells_dataset/basophil/BA_232284.jpg,Ejemplo por clase,basophil,cbam,ig,0.40948915481567383,0.20241238176822662,1.5974481105804443
+0,bloodcells_dataset/basophil/BA_232284.jpg,Ejemplo por clase,basophil,self,ig,0.5653771162033081,0.3353061378002167,1.0927112102508545
+0,bloodcells_dataset/basophil/BA_232284.jpg,Ejemplo por clase,basophil,atencion,basophil,0.49532386660575867,0.49532386660575867,0.7025434374809265
+1,bloodcells_dataset/eosinophil/EO_219842.jpg,Ejemplo por clase,eosinophil,normal,eosinophil,0.9115002751350403,0.9115002751350403,0.09266339987516403
+1,bloodcells_dataset/eosinophil/EO_219842.jpg,Ejemplo por clase,eosinophil,cbam,eosinophil,0.9897885918617249,0.9897885918617249,0.010263875126838684
+1,bloodcells_dataset/eosinophil/EO_219842.jpg,Ejemplo por clase,eosinophil,self,eosinophil,0.9937825798988342,0.9937825798988342,0.0062368521466851234
+1,bloodcells_dataset/eosinophil/EO_219842.jpg,Ejemplo por clase,eosinophil,atencion,eosinophil,0.9927133917808533,0.9927133917808533,0.007313266396522522
+2,bloodcells_dataset/erythroblast/ERB_944797.jpg,Ejemplo por clase,erythroblast,normal,erythroblast,0.7595846056938171,0.7595846056938171,0.27498355507850647
+2,bloodcells_dataset/erythroblast/ERB_944797.jpg,Ejemplo por clase,erythroblast,cbam,erythroblast,0.8954643607139587,0.8954643607139587,0.11041286587715149
+2,bloodcells_dataset/erythroblast/ERB_944797.jpg,Ejemplo por clase,erythroblast,self,erythroblast,0.9911832809448242,0.9911832809448242,0.008855829946696758
+2,bloodcells_dataset/erythroblast/ERB_944797.jpg,Ejemplo por clase,erythroblast,atencion,erythroblast,0.9931498169898987,0.9931498169898987,0.006873771082609892
+3,bloodcells_dataset/ig/MY_709733.jpg,Ejemplo por clase,ig,normal,erythroblast,0.4963279962539673,0.0943705216050148,2.3605265617370605
+3,bloodcells_dataset/ig/MY_709733.jpg,Ejemplo por clase,ig,cbam,neutrophil,0.4504900276660919,0.06646697968244553,2.711050033569336
+3,bloodcells_dataset/ig/MY_709733.jpg,Ejemplo por clase,ig,self,erythroblast,0.4575307071208954,0.3942290246486664,0.9308232069015503
+3,bloodcells_dataset/ig/MY_709733.jpg,Ejemplo por clase,ig,atencion,erythroblast,0.7626968026161194,0.19494011998176575,1.63506281375885
+4,bloodcells_dataset/lymphocyte/LY_185090.jpg,Ejemplo por clase,lymphocyte,normal,lymphocyte,0.5643699169158936,0.5643699169158936,0.5720453858375549
+4,bloodcells_dataset/lymphocyte/LY_185090.jpg,Ejemplo por clase,lymphocyte,cbam,lymphocyte,0.3569442629814148,0.3569442629814148,1.0301755666732788
+4,bloodcells_dataset/lymphocyte/LY_185090.jpg,Ejemplo por clase,lymphocyte,self,lymphocyte,0.6828845143318176,0.6828845143318176,0.381429523229599
+4,bloodcells_dataset/lymphocyte/LY_185090.jpg,Ejemplo por clase,lymphocyte,atencion,lymphocyte,0.7944443821907043,0.7944443821907043,0.23011231422424316
+5,bloodcells_dataset/monocyte/MO_140180.jpg,Ejemplo por clase,monocyte,normal,monocyte,0.8041481971740723,0.8041481971740723,0.21797168254852295
+5,bloodcells_dataset/monocyte/MO_140180.jpg,Ejemplo por clase,monocyte,cbam,monocyte,0.5813847184181213,0.5813847184181213,0.5423425436019897
+5,bloodcells_dataset/monocyte/MO_140180.jpg,Ejemplo por clase,monocyte,self,monocyte,0.9287247657775879,0.9287247657775879,0.07394285500049591
+5,bloodcells_dataset/monocyte/MO_140180.jpg,Ejemplo por clase,monocyte,atencion,monocyte,0.7943707704544067,0.7943707704544067,0.23020493984222412
+6,bloodcells_dataset/neutrophil/SNE_483814.jpg,Ejemplo por clase,neutrophil,normal,neutrophil,0.7240714430809021,0.7240714430809021,0.32286521792411804
+6,bloodcells_dataset/neutrophil/SNE_483814.jpg,Ejemplo por clase,neutrophil,cbam,neutrophil,0.9920868277549744,0.9920868277549744,0.007944650948047638
+6,bloodcells_dataset/neutrophil/SNE_483814.jpg,Ejemplo por clase,neutrophil,self,neutrophil,0.9820499420166016,0.9820499420166016,0.018113086000084877
+6,bloodcells_dataset/neutrophil/SNE_483814.jpg,Ejemplo por clase,neutrophil,atencion,neutrophil,0.9885820746421814,0.9885820746421814,0.011483640410006046
+7,bloodcells_dataset/platelet/PLATELET_703067.jpg,Ejemplo por clase,platelet,normal,platelet,0.9347612261772156,0.9347612261772156,0.06746415793895721
+7,bloodcells_dataset/platelet/PLATELET_703067.jpg,Ejemplo por clase,platelet,cbam,platelet,0.9953787326812744,0.9953787326812744,0.004631980787962675
+7,bloodcells_dataset/platelet/PLATELET_703067.jpg,Ejemplo por clase,platelet,self,platelet,0.9961775541305542,0.9961775541305542,0.003829765599220991
+7,bloodcells_dataset/platelet/PLATELET_703067.jpg,Ejemplo por clase,platelet,atencion,platelet,0.9905804991722107,0.9905804991722107,0.009464159607887268
+8,bloodcells_dataset/platelet/PLATELET_137898.jpg,Todos aciertan,platelet,normal,platelet,0.986535370349884,0.986535370349884,0.01355609018355608
+8,bloodcells_dataset/platelet/PLATELET_137898.jpg,Todos aciertan,platelet,cbam,platelet,0.9930496215820312,0.9930496215820312,0.006974636577069759
+8,bloodcells_dataset/platelet/PLATELET_137898.jpg,Todos aciertan,platelet,self,platelet,0.9972118735313416,0.9972118735313416,0.002792033366858959
+8,bloodcells_dataset/platelet/PLATELET_137898.jpg,Todos aciertan,platelet,atencion,platelet,0.9944816827774048,0.9944816827774048,0.005533615127205849
+9,bloodcells_dataset/monocyte/MO_678255.jpg,Todos fallan,monocyte,normal,ig,0.3776913285255432,0.28154951333999634,1.2674469947814941
+9,bloodcells_dataset/monocyte/MO_678255.jpg,Todos fallan,monocyte,cbam,ig,0.4722454249858856,0.10181296616792679,2.2846179008483887
+9,bloodcells_dataset/monocyte/MO_678255.jpg,Todos fallan,monocyte,self,basophil,0.7977616190910339,0.05476200208067894,2.9047586917877197
+9,bloodcells_dataset/monocyte/MO_678255.jpg,Todos fallan,monocyte,atencion,ig,0.5331651568412781,0.37538209557533264,0.979810893535614
+10,bloodcells_dataset/neutrophil/BNE_878373.jpg,cbam corrige a CNN,neutrophil,normal,monocyte,0.5207033157348633,0.08809830248355865,2.4293019771575928
+10,bloodcells_dataset/neutrophil/BNE_878373.jpg,cbam corrige a CNN,neutrophil,cbam,neutrophil,0.6624841690063477,0.6624841690063477,0.41175857186317444
+10,bloodcells_dataset/neutrophil/BNE_878373.jpg,cbam corrige a CNN,neutrophil,self,neutrophil,0.72636878490448,0.72636878490448,0.31969740986824036
+10,bloodcells_dataset/neutrophil/BNE_878373.jpg,cbam corrige a CNN,neutrophil,atencion,monocyte,0.4542652666568756,0.13737079501152039,1.9850714206695557
+11,bloodcells_dataset/monocyte/MO_84210.jpg,cbam falla y CNN acierta,monocyte,normal,monocyte,0.5975069999694824,0.5975069999694824,0.5149893164634705
+11,bloodcells_dataset/monocyte/MO_84210.jpg,cbam falla y CNN acierta,monocyte,cbam,ig,0.4797847867012024,0.373045951128006,0.9860536456108093
+11,bloodcells_dataset/monocyte/MO_84210.jpg,cbam falla y CNN acierta,monocyte,self,ig,0.4429616630077362,0.35539090633392334,1.0345369577407837
+11,bloodcells_dataset/monocyte/MO_84210.jpg,cbam falla y CNN acierta,monocyte,atencion,monocyte,0.5645459294319153,0.5645459294319153,0.5717335939407349
+12,bloodcells_dataset/ig/MY_73498.jpg,self corrige a CNN,ig,normal,erythroblast,0.6288354992866516,0.12037987262010574,2.117102861404419
+12,bloodcells_dataset/ig/MY_73498.jpg,self corrige a CNN,ig,cbam,ig,0.5985608100891113,0.5985608100891113,0.513227105140686
+12,bloodcells_dataset/ig/MY_73498.jpg,self corrige a CNN,ig,self,ig,0.9138932824134827,0.9138932824134827,0.09004149585962296
+12,bloodcells_dataset/ig/MY_73498.jpg,self corrige a CNN,ig,atencion,ig,0.47463005781173706,0.47463005781173706,0.7452195882797241
+13,bloodcells_dataset/monocyte/MO_670614.jpg,self falla y CNN acierta,monocyte,normal,monocyte,0.6642993688583374,0.6642993688583374,0.40902242064476013
+13,bloodcells_dataset/monocyte/MO_670614.jpg,self falla y CNN acierta,monocyte,cbam,ig,0.5189664363861084,0.35560372471809387,1.0339382886886597
+13,bloodcells_dataset/monocyte/MO_670614.jpg,self falla y CNN acierta,monocyte,self,ig,0.5396400094032288,0.3890388607978821,0.9440761208534241
+13,bloodcells_dataset/monocyte/MO_670614.jpg,self falla y CNN acierta,monocyte,atencion,monocyte,0.6271200776100159,0.6271200776100159,0.466617226600647
+14,bloodcells_dataset/monocyte/MO_321941.jpg,atencion corrige a CNN,monocyte,normal,ig,0.5798196196556091,0.34289830923080444,1.0703213214874268
+14,bloodcells_dataset/monocyte/MO_321941.jpg,atencion corrige a CNN,monocyte,cbam,ig,0.598766028881073,0.327572226524353,1.116046667098999
+14,bloodcells_dataset/monocyte/MO_321941.jpg,atencion corrige a CNN,monocyte,self,ig,0.5138260126113892,0.4553513824939728,0.7866858243942261
+14,bloodcells_dataset/monocyte/MO_321941.jpg,atencion corrige a CNN,monocyte,atencion,monocyte,0.4867995083332062,0.4867995083332062,0.7199029326438904
+15,bloodcells_dataset/basophil/BA_616487.jpg,atencion falla y CNN acierta,basophil,normal,basophil,0.4875582754611969,0.4875582754611969,0.7183454632759094
+15,bloodcells_dataset/basophil/BA_616487.jpg,atencion falla y CNN acierta,basophil,cbam,neutrophil,0.5189393758773804,0.1453447788953781,1.9286465644836426
+15,bloodcells_dataset/basophil/BA_616487.jpg,atencion falla y CNN acierta,basophil,self,basophil,0.8864437937736511,0.8864437937736511,0.12053757905960083
+15,bloodcells_dataset/basophil/BA_616487.jpg,atencion falla y CNN acierta,basophil,atencion,lymphocyte,0.5520939826965332,0.31990671157836914,1.139725923538208

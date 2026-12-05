@@ -1,0 +1,16 @@
+{
+  "modelo": "atencion",
+  "semilla": 0,
+  "parametros": 36776,
+  "mejor_epoca": 3,
+  "f1_val": 0.8736563457439842,
+  "motivo_parada": "max_epocas",
+  "epocas_ejecutadas": 3,
+  "seg_por_epoca": 16.750215641666653,
+  "seg_total": 50.250646924999955,
+  "seg_solo_train": 45.665239966999934,
+  "seg_solo_val": 4.585406958000021,
+  "seg_real_modelo": 50.30035183199999,
+  "vram_pico_asignada_MiB": null,
+  "vram_pico_reservada_MiB": null
+}

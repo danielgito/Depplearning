@@ -1,0 +1,17 @@
+path,real,grupo
+bloodcells_dataset/basophil/BA_232284.jpg,basophil,Ejemplo por clase
+bloodcells_dataset/eosinophil/EO_219842.jpg,eosinophil,Ejemplo por clase
+bloodcells_dataset/erythroblast/ERB_944797.jpg,erythroblast,Ejemplo por clase
+bloodcells_dataset/ig/MY_709733.jpg,ig,Ejemplo por clase
+bloodcells_dataset/lymphocyte/LY_185090.jpg,lymphocyte,Ejemplo por clase
+bloodcells_dataset/monocyte/MO_140180.jpg,monocyte,Ejemplo por clase
+bloodcells_dataset/neutrophil/SNE_483814.jpg,neutrophil,Ejemplo por clase
+bloodcells_dataset/platelet/PLATELET_703067.jpg,platelet,Ejemplo por clase
+bloodcells_dataset/platelet/PLATELET_137898.jpg,platelet,Todos aciertan
+bloodcells_dataset/monocyte/MO_678255.jpg,monocyte,Todos fallan
+bloodcells_dataset/neutrophil/BNE_878373.jpg,neutrophil,cbam corrige a CNN
+bloodcells_dataset/monocyte/MO_84210.jpg,monocyte,cbam falla y CNN acierta
+bloodcells_dataset/ig/MY_73498.jpg,ig,self corrige a CNN
+bloodcells_dataset/monocyte/MO_670614.jpg,monocyte,self falla y CNN acierta
+bloodcells_dataset/monocyte/MO_321941.jpg,monocyte,atencion corrige a CNN
+bloodcells_dataset/basophil/BA_616487.jpg,basophil,atencion falla y CNN acierta

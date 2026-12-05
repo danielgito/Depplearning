@@ -1,0 +1,52 @@
+{
+  "modelos": {
+    "normal": "CNN convencional",
+    "cbam": "CNN + CBAM",
+    "self": "CNN + Self-Attention",
+    "atencion": "CNN + Cross-Attention"
+  },
+  "semillas": [
+    0
+  ],
+  "semilla_particion": 0,
+  "lote": 64,
+  "lr": 0.001,
+  "optimizador": "Adam",
+  "perdida": "CrossEntropyLoss",
+  "max_epocas": 3,
+  "paciencia": 10,
+  "clases": [
+    "basophil",
+    "eosinophil",
+    "erythroblast",
+    "ig",
+    "lymphocyte",
+    "monocyte",
+    "neutrophil",
+    "platelet"
+  ],
+  "media": [
+    0.8740309805628339,
+    0.748718009235788,
+    0.721453268824963
+  ],
+  "desviacion": [
+    0.15126624311934267,
+    0.17508648830509796,
+    0.07648705257428723
+  ],
+  "aumento": "volteos horizontal y vertical",
+  "redimension": "PIL bilineal",
+  "resolucion": [
+    48,
+    48
+  ],
+  "microlote": 16,
+  "precision_mixta": false,
+  "dispositivo": "cpu",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "seg_preparacion_datos": 24.566259543
+}

@@ -1,0 +1,9 @@
+clase_real,CNN convencional,CNN + CBAM,CNN + Self-Attention,CNN + Cross-Attention
+basophil,"ig: 47, lymphocyte: 30, eosinophil: 21, monocyte: 15, neutrophil: 1","ig: 68, lymphocyte: 17, neutrophil: 12, eosinophil: 5, monocyte: 4","ig: 15, lymphocyte: 9, monocyte: 2, eosinophil: 2, erythroblast: 1, neutrophil: 1","ig: 41, lymphocyte: 12, erythroblast: 6, eosinophil: 3, monocyte: 2"
+eosinophil,"neutrophil: 4, lymphocyte: 1","neutrophil: 9, ig: 2","neutrophil: 5, ig: 1","ig: 2, neutrophil: 2"
+erythroblast,"platelet: 12, ig: 3, lymphocyte: 2, neutrophil: 2","ig: 25, platelet: 19, neutrophil: 12, lymphocyte: 9","ig: 8, lymphocyte: 4, basophil: 2","ig: 4, lymphocyte: 4, platelet: 1"
+ig,"monocyte: 44, basophil: 12, lymphocyte: 12, neutrophil: 11, erythroblast: 9, eosinophil: 7","neutrophil: 59, monocyte: 14, basophil: 8, eosinophil: 8, lymphocyte: 2","basophil: 29, neutrophil: 15, monocyte: 10, eosinophil: 6, lymphocyte: 6, erythroblast: 3","monocyte: 40, basophil: 9, erythroblast: 9, lymphocyte: 5, neutrophil: 5, eosinophil: 2"
+lymphocyte,"ig: 5, neutrophil: 4, monocyte: 3, erythroblast: 2","neutrophil: 13, ig: 13, erythroblast: 12, basophil: 1","erythroblast: 11, ig: 6, basophil: 2, monocyte: 2","erythroblast: 8, ig: 7, monocyte: 2, neutrophil: 1"
+monocyte,"ig: 41, lymphocyte: 3, erythroblast: 1","ig: 116, neutrophil: 8, basophil: 1","ig: 63, basophil: 8, neutrophil: 1","ig: 37, erythroblast: 1"
+neutrophil,"ig: 15, platelet: 5, erythroblast: 4, eosinophil: 3, monocyte: 2, lymphocyte: 1","ig: 5, platelet: 1","ig: 10, eosinophil: 2, erythroblast: 1, monocyte: 1","ig: 10, erythroblast: 5, monocyte: 4, eosinophil: 2"
+platelet,sin errores,neutrophil: 1,sin errores,sin errores
