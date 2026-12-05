@@ -1,6 +1,6 @@
 # Clasificación de células sanguíneas e interpretabilidad
 
-Se comparan cuatro CNN para clasificar ocho tipos de células sanguíneas. La entrega incluye el notebook original, una ejecución exploratoria completa y los archivos generados por esa ejecución.
+**Estado de la corrida original.** La ejecución nueva del protocolo completo a 360 × 360 está pendiente porque el entorno de ejecución carece de GPU CUDA. Las métricas de Tesla T4 provienen del notebook recibido. Los pesos y mapas publicados en esta carpeta proceden de la ejecución exploratoria a 48 × 48 en CPU.
 
 ## Corrida original en GPU
 
